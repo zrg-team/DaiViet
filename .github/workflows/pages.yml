@@ -20,7 +20,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
         with:
@@ -33,5 +33,14 @@ jobs:
       - uses: actions/upload-pages-artifact@v4
         with:
           path: site
+      # Pages can take a moment to see a completed upload. Reuse the same
+      # artifact on retry so this run always has exactly one github-pages zip.
       - uses: actions/deploy-pages@v4
         id: deployment
+        continue-on-error: true
+      - name: Wait for Pages to index the upload
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - uses: actions/deploy-pages@v4
+        id: retry
+        if: steps.deployment.outcome == 'failure'
