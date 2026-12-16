@@ -1,15 +1,15 @@
 {
 	"name": "Đại Việt",
 	"version": "1.0.0",
-	"build": "11",
-	"commit": "94e784f",
-	"date": "2026-12-16T21:22:59.468Z",
-	"id": "1.0.0-demo-11-94e784f",
-	"label": "Bản chơi thử · v1.0.0 · bản dựng 11 · 94e784f",
+	"build": "12",
+	"commit": "a37cfe9",
+	"date": "2026-12-16T21:39:35.617Z",
+	"id": "1.0.0-demo-12-a37cfe9",
+	"label": "Bản chơi thử · v1.0.0 · bản dựng 12 · a37cfe9",
 	"demo": true,
 	"files": 6727,
-	"bytes": 65497688,
-	"firstLoad": 55593911,
+	"bytes": 65497750,
+	"firstLoad": 55593973,
 	"later": 6326,
 	"laterBytes": 9858740
 }
