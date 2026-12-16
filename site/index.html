@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+	<meta name="theme-color" content="#0b1921">
+	<title>Đại Việt · Cống Phù Sa</title>
+	<meta name="description" content="Lái đò ngược dòng đến Bến Vạc và khám phá Đầm Đước trong bản chơi thử Đại Việt · Cống Phù Sa.">
+	<link rel="icon" href="icon.png">
+	<link rel="stylesheet" href="site.css">
+	<script type="module" src="site.js"></script>
+</head>
+<body>
+	<header>
+		<canvas id="river" width="960" height="270" aria-hidden="true"></canvas>
+		<button id="language" type="button" aria-label="Tiếng Việt / English">
+			<span lang="vi">VI</span> / <span lang="en">EN</span>
+		</button>
+		<div class="menu">
+			<h1>
+				<canvas id="logo" width="156" height="44" aria-hidden="true"></canvas>
+				<span class="name">Đại Việt</span>
+				<span class="subtitle" data-en="SILTLOCK">CỐNG PHÙ SA</span>
+			</h1>
+			<a class="play" href="play/?play=1">
+				<span class="new" data-en="Play the browser demo">Chơi thử trên trình duyệt</span>
+				<span class="resume" data-en="Continue">Tiếp tục</span>
+			</a>
+			<p class="scope" data-en="The demo covers Bến Vạc and the surrounding Đầm Đước region.">Bản chơi thử gồm Bến Vạc và vùng Đầm Đước.</p>
+			<nav>
+				<a href="#ben-vac" data-en="Visit Bến Vạc">Ghé Bến Vạc</a>
+				<a href="play/" data-en="Open game menu">Vào trình đơn</a>
+			</nav>
+		</div>
+	</header>
+	<main id="ben-vac">
+		<section>
+			<div>
+				<h2 data-en="Against the current">Chuyến đò ngược dòng</h2>
+				<p data-en="Rooftops break the surface of the river. The ferryman hands you the tiller. A red chest floats to your left, a bronze bell to your right. You have time to reach just one.">Giữa dòng sông bỗng nhô lên mấy mái nhà. Bác lái đò nhờ bạn cầm lái. Hòm đỏ bên trái, chuông đồng bên phải. Bạn chỉ kịp vớt một thứ.</p>
+				<p data-en="Once ashore, name your traveller and visit Bến Vạc market. Ask Lài at the porridge stall who took her boat, or follow the riverbank to the chest by the bridge.">Lên bờ, bạn đặt tên cho nhân vật rồi ghé chợ Bến Vạc. Hỏi chị Lài ở hàng cháo xem ai giữ ghe của nhà chị, hoặc men theo bờ sông tìm chiếc tráp dưới chân cầu.</p>
+			</div>
+			<img src="ben-vac.png" alt="Bến Vạc, Đầm Đước" loading="lazy" width="1280" height="720">
+		</section>
+		<section>
+			<div>
+				<h2 data-en="How to play">Cách chơi</h2>
+				<p data-en="On a phone, tap the left or right side of the screen to steer.">Trên điện thoại, chạm bên trái hoặc bên phải màn hình để lái đò.</p>
+				<p data-en="Come back in the same browser to continue your journey.">Để chơi tiếp, hãy mở lại trang này trong cùng trình duyệt.</p>
+			</div>
+			<dl>
+				<dt><kbd>←</kbd> <kbd>→</kbd></dt><dd data-en="Steer the ferry left or right">Lái đò sang trái hoặc phải</dd>
+				<dt><kbd>Z</kbd></dt><dd data-en="Skip the crossing or confirm a choice">Bỏ qua chuyến đò hoặc xác nhận lựa chọn</dd>
+				<dt><kbd>X</kbd></dt><dd data-en="Talk or inspect an object">Nói chuyện hoặc xem đồ vật</dd>
+				<dt><kbd>M</kbd></dt><dd data-en="Open the map">Mở bản đồ</dd>
+			</dl>
+		</section>
+		<a class="play" href="play/?play=1">
+			<span class="new" data-en="Play the browser demo">Chơi thử trên trình duyệt</span>
+			<span class="resume" data-en="Continue">Tiếp tục</span>
+		</a>
+	</main>
+</body>
+</html>

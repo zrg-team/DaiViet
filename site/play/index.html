@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+	<title>Đại Việt · Cống Phù Sa</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover">
+	
+	<!-- Made with Construct, the game and app creator :: https://www.construct.net -->
+	<meta name="generator" content="Scirra Construct">
+
+	<meta name="description" content="Bản chơi thử tại Bến Vạc, Đầm Đước.">
+
+	<link rel="manifest" href="appmanifest.json">
+	<link rel="apple-touch-icon" sizes="128x128" href="icons/icon-128.png">
+	<link rel="apple-touch-icon" sizes="256x256" href="icons/icon-256.png">
+	<link rel="apple-touch-icon" sizes="512x512" href="icons/icon-512.png">
+	<link rel="icon" type="image/png" href="icons/icon-512.png">
+
+	<link rel="stylesheet" href="style.css">
+
+
+
+<!-- saigon:head (tools/publish/web/finish.mjs) -->
+<link rel="icon" type="image/png" sizes="16x16" href="icons/icon-16.png">
+<link rel="icon" type="image/png" sizes="32x32" href="icons/icon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="icons/icon-64.png">
+<meta name="theme-color" content="#0b1921">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Đại Việt">
+<style>
+html, body { background: #0b1921; }
+#sg-splash { position: fixed; left: 0; top: 0; width: 100%; height: 100%; z-index: 2147483000; pointer-events: none;
+	image-rendering: crisp-edges; image-rendering: pixelated; transition: opacity .35s ease-out; }
+.sg-version { position: fixed; z-index: 2147483001; pointer-events: none; box-sizing: border-box;
+	--sg-inset-top: env(safe-area-inset-top, 0px); --sg-inset-right: env(safe-area-inset-right, 0px); --sg-inset-left: env(safe-area-inset-left, 0px);
+	--sg-inset-bottom: env(safe-area-inset-bottom, 0px);
+	bottom: calc(var(--sg-inset-bottom) + 12px); left: calc(var(--sg-inset-left) + 14px); width: max-content;
+	max-width: calc(100% - var(--sg-inset-left) - var(--sg-inset-right) - 16px); overflow-wrap: anywhere;
+	color: #93adb5; font: 12px/16px system-ui, sans-serif; }
+.sg-dock.sg-tap:hover { filter: brightness(1.25); }
+.sg-chip { position: fixed; z-index: 2147483001; display: none; pointer-events: none; image-rendering: crisp-edges; image-rendering: pixelated; }
+.sg-chip.sg-on { display: block; }
+.sg-chip.sg-tap { pointer-events: auto; cursor: pointer; }
+.sg-help { position: fixed; left: 0; top: 0; width: 100%; height: 100%; z-index: 2147483002; display: none; background: rgba(12, 6, 24, .78); }
+.sg-help.sg-on { display: block; }
+.sg-help canvas { position: absolute; image-rendering: crisp-edges; image-rendering: pixelated; }
+.sg-arrow { animation: sg-down .8s ease-in-out infinite; }
+.sg-arrow.sg-up { animation-name: sg-up; }
+@keyframes sg-down { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(8px); } }
+@keyframes sg-up { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+</style>
+<script>window.SAIGON_BOOT = {"build":{"name":"Đại Việt","version":"1.0.0","build":"dev","commit":"02916da","date":"2026-12-16T16:09:30.011Z","id":"1.0.0-demo-dev-02916da","label":"Bản chơi thử · v1.0.0 · bản thử · 02916da","demo":true},"view":[270,480],"bg":"#0b1921","art":"boot/daiVietArt.js","font":{"img":"boot/textfont.png","cw":8,"ch":16,"set":"!\"#$%&'()*+,-./0123456789:;\u003c=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]^_`abcdefghijklmnopqrstuvwxyz{|}~ĐƠƯđơư°£…–—·×→áàảãạăắằẳẵặâấầẩẫậéèẻẽẹêếềểễệíìỉĩịóòỏõọôốồổỗộớờởỡợúùủũụứừửữựýỳỷỹỵÁÀẢÃẠĂẮẰẲẴẶÂẤẦẨẪẬÉÈẺẼẸÊẾỀỂỄỆÍÌỈĨỊÓÒỎÕỌÔỐỒỔỖỘỚỜỞỠỢÚÙỦŨỤỨỪỬỮỰÝỲỶỸỴ","spacing":[[2,"!'.:i|·ị"],[3," (),;[]`jlíìỉ"],[4,"\"*+-/1\u003c=>I\\^ftvx{}°×ĩÍÌỈĨỊ"],[5,"023456789?ABCDEFGHJKLPRSUZ_abcdeghknopqrsuyz~£–→áàảãạăẵặâấẫậéèẻẽẹêếễệóòỏõọôốỗộúùủũụýỳỷỹỵÁÀẢÃẠĂẮẰẲẴẶÂẤẦẨẪẬÉÈẺẼẸÊẾỀỂỄỆÚÙỦŨỤ"],[6,"#$%&@MNOQTVWXYmwĐđơư…—ắầẩềểồổớờởỡợứừửữựÓÒỎÕỌÔỐỒỔỖỘÝỲỶỸỴ"],[7,"ƠƯằẳỚỜỞỠỢỨỪỬỮỰ"]]},"bytes":55552970};</script>
+<!-- /saigon:head -->
+</head> 
+ 
+<body>
+<!-- saigon:body (tools/publish/web/finish.mjs) -->
+<canvas id="sg-splash" aria-label="Đại Việt"></canvas>
+<script src="boot/boot.js"></script>
+<!-- /saigon:body -->
+
+	
+
+<script>
+if (location.protocol.substr(0, 4) === "file")
+{
+	alert("Web exports won't work until you upload them. (When running on the file: protocol, browsers block many features from working for security reasons.)");
+}
+</script>
+	
+	<noscript>
+		<div id="notSupportedWrap">
+			<h2 id="notSupportedTitle">This content requires JavaScript</h2>
+			<p class="notSupportedMessage">JavaScript appears to be disabled. Please enable it to view this content.</p>
+		</div>
+	</noscript>
+	<script src="scripts/modernjscheck.js"></script>
+	<script src="scripts/supportcheck.js"></script>
+	<script src="scripts/offlineclient.js" type="module"></script>
+	<script src="scripts/main.js" type="module"></script>
+	<script src="scripts/register-sw.js" type="module"></script>
+
+</body> 
+</html>

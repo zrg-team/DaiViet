@@ -1,0 +1,118 @@
+:root {
+	--ink: #0b1921;
+	--paper: #f5e7c7;
+	--sun: #ffb674;
+	color: var(--paper);
+	background: var(--ink);
+	font: 100%/1.6 system-ui, sans-serif;
+}
+* { box-sizing: border-box }
+body, h1, h2, dl, dd { margin: 0 }
+a { color: inherit; text-underline-offset: .3em }
+button { cursor: pointer; font: inherit }
+button:focus-visible, a:focus-visible { outline: 3px solid white; outline-offset: 5px }
+header {
+	position: relative;
+	isolation: isolate;
+	overflow: hidden;
+	min-height: max(32rem, 100svh);
+	display: grid;
+	align-items: center;
+	padding: 5rem 0 7rem;
+}
+canvas { display: block; image-rendering: pixelated }
+#river {
+	position: absolute;
+	z-index: -1;
+	bottom: 0;
+	left: 74%;
+	transform: translateX(-64.58%);
+	height: clamp(35vw, 100%, 60vw);
+	width: auto;
+}
+#language {
+	position: absolute;
+	top: max(1.25rem, env(safe-area-inset-top));
+	right: max(4vw, env(safe-area-inset-right));
+	padding: .65rem 1rem;
+	border: 0;
+	background: var(--ink);
+	font-weight: 700;
+	color: #afc5c6;
+}
+#language:hover, nav a:hover { color: white; text-decoration: underline }
+html[lang=vi] #language [lang=vi], html[lang=en] #language [lang=en] { color: var(--sun) }
+.menu { width: 52%; text-align: center }
+h1 { font: bold clamp(3rem, 7vw, 7rem)/1.1 Georgia, serif }
+#logo { display: none; width: min(38vw, 36rem); height: auto; margin: auto }
+.painted #logo { display: block }
+.painted .name { display: block; height: 0; overflow: hidden }
+.subtitle {
+	display: block;
+	margin: 1.2rem 0 clamp(2.25rem, 6vh, 4.5rem);
+	font: 600 clamp(.94rem, 1.4vw, 1.35rem)/1.5 Georgia, serif;
+	letter-spacing: .22em;
+	padding-left: .22em;
+}
+.play {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: .75em;
+	background: var(--sun);
+	color: var(--ink);
+	font-size: clamp(1rem, 1.35vw, 1.2rem);
+	font-weight: 750;
+	padding: .8em 1.5em;
+	min-width: min(17rem, 94%);
+	text-decoration: none;
+	border-bottom: 4px solid #b96539;
+}
+.play::before {
+	content: "";
+	width: 12px;
+	height: 16px;
+	background: currentColor;
+	clip-path: polygon(0 0, 33% 0, 33% 17%, 66% 17%, 66% 33%, 100% 33%, 100% 67%, 66% 67%, 66% 83%, 33% 83%, 33% 100%, 0 100%);
+}
+.play:hover { background: #ffcf91 }
+.play:active { transform: translateY(2px) }
+.saved .new, html:not(.saved) .resume { display: none }
+.scope { font-size: .92rem; margin: .9rem auto .3rem; max-width: 90%; text-wrap: balance }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 1.5rem }
+nav a { padding: .6rem 0; font-weight: 600; text-decoration: none }
+main { padding: clamp(3rem, 7vw, 7rem) max(6vw, env(safe-area-inset-left)); max-width: 99rem; margin: auto }
+section {
+	display: grid;
+	grid-template-columns: 2fr 3fr;
+	align-items: center;
+	gap: clamp(2rem, 6vw, 6rem);
+	margin-bottom: 3rem;
+}
+section + section { padding-top: 3rem; border-top: 1px solid #36505a }
+h2 { font: bold clamp(1.9rem, 3.3vw, 3.4rem)/1.15 Georgia, serif; text-wrap: balance }
+p, dl { color: #cfdddb; font-size: clamp(1rem, 1.25vw, 1.15rem) }
+p:last-child { margin-bottom: 0 }
+img { width: 100%; height: auto }
+dl { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 1rem }
+dt { white-space: nowrap }
+kbd { display: inline-block; min-width: 2.25rem; text-align: center; border: 1px solid #669192; font: bold 1rem/2 system-ui }
+@media (max-width: 47rem), (max-aspect-ratio: 1/1) {
+	header { align-items: start; min-height: max(35rem, 100svh); padding: max(5.5rem, 12svh) 1rem max(15rem, 44svh) }
+	#river { left: 50%; height: auto; width: max(150vw, 159svh) }
+	.menu { width: 100% }
+	#logo { width: min(81vw, 25rem) }
+	.subtitle { margin: 1rem 0 2rem }
+	section { grid-template-columns: 1fr; gap: 1.5rem; margin-bottom: 2rem }
+	section + section { padding-top: 2rem }
+}
+@media (max-height: 32rem) and (orientation: landscape) {
+	header { min-height: max(19rem, 100svh); padding: 3rem 0 2rem; align-items: center }
+	.menu { width: 60% }
+	#logo { width: 35vw }
+	#river { left: 79%; width: auto; height: 100% }
+	.subtitle { margin: .45rem 0 1.2rem }
+	#language { top: .25rem; right: env(safe-area-inset-right) }
+	.scope { margin: .55rem auto 0; font-size: .84rem }
+	.play { min-width: 0; padding: .6rem 1rem }
+}

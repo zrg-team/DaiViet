@@ -1,0 +1,15 @@
+{
+	"name": "Đại Việt",
+	"version": "1.0.0",
+	"build": "dev",
+	"commit": "02916da",
+	"date": "2026-12-16T16:09:30.011Z",
+	"id": "1.0.0-demo-dev-02916da",
+	"label": "Bản chơi thử · v1.0.0 · bản thử · 02916da",
+	"demo": true,
+	"files": 6727,
+	"bytes": 65457630,
+	"firstLoad": 55552970,
+	"later": 6326,
+	"laterBytes": 9858740
+}
