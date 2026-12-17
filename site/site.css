@@ -43,17 +43,10 @@ canvas { display: block; image-rendering: pixelated }
 #language:hover, nav a:hover { color: white; text-decoration: underline }
 html[lang=vi] #language [lang=vi], html[lang=en] #language [lang=en] { color: var(--sun) }
 .menu { width: 52%; text-align: center }
-h1 { font: bold clamp(3rem, 7vw, 7rem)/1.1 Georgia, serif }
+h1 { font: bold clamp(2rem, 4vw, 4rem)/1.1 Georgia, serif; margin-bottom: clamp(2.25rem, 6vh, 4.5rem) }
 #logo { display: none; width: min(38vw, 36rem); height: auto; margin: auto }
 .painted #logo { display: block }
 .painted .name { display: block; height: 0; overflow: hidden }
-.subtitle {
-	display: block;
-	margin: 1.2rem 0 clamp(2.25rem, 6vh, 4.5rem);
-	font: 600 clamp(.94rem, 1.4vw, 1.35rem)/1.5 Georgia, serif;
-	letter-spacing: .22em;
-	padding-left: .22em;
-}
 .play {
 	display: inline-flex;
 	align-items: center;
@@ -102,7 +95,7 @@ kbd { display: inline-block; min-width: 2.25rem; text-align: center; border: 1px
 	#river { left: 50%; height: auto; width: max(150vw, 159svh) }
 	.menu { width: 100% }
 	#logo { width: min(81vw, 25rem) }
-	.subtitle { margin: 1rem 0 2rem }
+	h1 { margin-bottom: 2rem }
 	section { grid-template-columns: 1fr; gap: 1.5rem; margin-bottom: 2rem }
 	section + section { padding-top: 2rem }
 }
@@ -111,7 +104,7 @@ kbd { display: inline-block; min-width: 2.25rem; text-align: center; border: 1px
 	.menu { width: 60% }
 	#logo { width: 35vw }
 	#river { left: 79%; width: auto; height: 100% }
-	.subtitle { margin: .45rem 0 1.2rem }
+	h1 { margin-bottom: 1.2rem }
 	#language { top: .25rem; right: env(safe-area-inset-right) }
 	.scope { margin: .55rem auto 0; font-size: .84rem }
 	.play { min-width: 0; padding: .6rem 1rem }

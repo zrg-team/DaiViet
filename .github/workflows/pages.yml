@@ -1,4 +1,4 @@
-name: Deploy the Đại Việt demo
+name: Deploy the 9 River Mouths demo
 
 on:
   push:

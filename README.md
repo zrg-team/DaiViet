@@ -1,4 +1,4 @@
-# Đại Việt · Cống Phù Sa
+# 9 River Mouths
 
 [Chơi thử trên trình duyệt](https://zrg-team.github.io/DaiViet/?lang=vi) · [Play in English](https://zrg-team.github.io/DaiViet/?lang=en)
 
@@ -10,7 +10,7 @@ Bản chơi thử gồm **Bến Vạc và vùng Đầm Đước**. Dùng phím *
 
 Để chơi tiếp, mở lại trang trong cùng trình duyệt rồi chọn **Tiếp tục**. Nếu gặp lỗi, hãy [báo cho nhóm](https://github.com/zrg-team/DaiViet/issues/new) và cho biết bạn đang dùng thiết bị, trình duyệt nào.
 
-## English
+## Play in English
 
 Take the ferry to **Bến Vạc** and explore **Đầm Đước**. Steer with **←** and **→** or tap either side of the screen. On shore, press **X** to talk and **M** to open the map.
 

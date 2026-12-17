@@ -22,7 +22,6 @@ function render(lang) {
 	root.lang = lang === "en" ? "en" : "vi";
 	root.classList.toggle("saved", hasSave());
 	for (const label of labels) label.textContent = label.dataset[root.lang];
-	document.title = "Đại Việt · " + (root.lang === "en" ? "Siltlock" : "Cống Phù Sa");
 	for (const link of controls) {
 		const url = new URL(link.href);
 		url.searchParams.set("lang", root.lang);
@@ -47,8 +46,7 @@ window.addEventListener("storage", e => {
 // The title screen paints the same low-resolution scene. Only the moving water
 // and birds change, and neither needs a timer when the player scrolls past.
 if (typeof OffscreenCanvas !== "undefined") {
-	const logo = document.querySelector("#logo");
-	logo.getContext("2d").drawImage(wordmark(), 0, -12);
+	document.querySelector("#logo").getContext("2d").drawImage(wordmark(), 0, -5);
 	root.classList.add("painted");
 	const canvas = document.querySelector("#river");
 	const ctx = canvas.getContext("2d");
