@@ -1,15 +1,15 @@
 {
 	"name": "9 River Mouths",
 	"version": "1.0.0",
-	"build": "15",
-	"commit": "cd838e2",
-	"date": "2026-12-17T18:54:39.716Z",
-	"id": "1.0.0-demo-15-cd838e2",
-	"label": "Bản chơi thử · v1.0.0 · bản dựng 15 · cd838e2",
+	"build": "16",
+	"commit": "221b615",
+	"date": "2026-12-18T07:46:08.957Z",
+	"id": "1.0.0-demo-16-221b615",
+	"label": "Bản chơi thử · v1.0.0 · bản dựng 16 · 221b615",
 	"demo": true,
 	"files": 6727,
-	"bytes": 65596024,
-	"firstLoad": 55691319,
+	"bytes": 65595662,
+	"firstLoad": 55690957,
 	"later": 6326,
 	"laterBytes": 9858740
 }
